@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+*.json
+*.txt
+*.md
+!README.md
+!AGENTS.md
+!LICENSE
+!"Linkedin Style Assistant"/*.md
+
+# Personal data
+feed.md
+*_style_guide.md
+*_analysis.*
+
+# Personal directory
+"Personal - do not upload - gitignore"/
+
+# Logs
+*.log
