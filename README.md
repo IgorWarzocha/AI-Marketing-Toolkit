@@ -7,7 +7,7 @@ A collection of open-source tools for marketing, content creation, and AI-powere
 ## 🚀 What's Included
 
 ### LinkedIn Style Assistant
-Create your AI writing twin that sounds exactly like you. Extract your LinkedIn posts and generate a personalized style guide for AI assistants.
+Create your AI writing twin that sounds exactly like you. Extract your LinkedIn posts and generate a personalized style guide for AI assistants. Built with TypeScript for modern development.
 
 **Stop paying for:**
 - AI writing assistants with monthly fees
@@ -23,24 +23,33 @@ Create your AI writing twin that sounds exactly like you. Extract your LinkedIn 
 
 ### LinkedIn Style Assistant
 ```bash
-# 1. Copy your LinkedIn posts to feed.md
-# 2. Run the parser
-python3 "Linkedin Style Assistant/linkedin_parser.py" feed.md -u "Your Name" --style-prompt -f markdown -o my_style_guide.md
+# 1. Install dependencies
+bun install
 
-# 3. Paste the output into any AI assistant
-# 4. Start writing posts in your voice
+# 2. Copy your LinkedIn posts to feed.md
+# 3. Run the parser
+bun run start feed.md -u "Your Name" --style-prompt -f markdown
+
+# 4. Find your style guide in Linkedin-Style-Assistant/outputs/
+# 5. Paste the output into any AI assistant
+# 6. Start writing posts in your voice
 ```
 
 ## 📁 Project Structure
 
 ```
 AI Marketing Toolkit/
-├── Linkedin Style Assistant/          # LinkedIn post parser
-│   ├── linkedin_parser.py           # Main script
-│   ├── style_generation_prompt.md   # AI analysis prompt
-│   └── README.md                    # Detailed instructions
+├── Linkedin-Style-Assistant/        # LinkedIn post parser (TypeScript)
+│   ├── cli.ts                      # Command-line interface
+│   ├── linkedin-parser.ts          # Core parsing logic
+│   ├── output-formatter.ts         # Output handlers
+│   ├── types.ts                    # TypeScript interfaces
+│   ├── utils.ts                    # Utility functions
+│   ├── outputs/                    # Generated style guides
+│   └── README.md                   # Detailed instructions
 ├── AGENTS.md                        # Development guidelines
-└── README.md                        # This file
+├── CODING.MD                       # Coding standards
+└── README.md                       # This file
 ```
 
 ## 🎯 Why This Exists

@@ -1,0 +1,22 @@
+{
+  "name": "ai-marketing-toolkit",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "zod": "^4.1.12"
+  },
+  "scripts": {
+    "build": "bun build \"Linkedin-Style-Assistant/cli.ts\" --outdir ./dist --target bun",
+    "start": "bun run \"Linkedin-Style-Assistant/cli.ts\"",
+    "dev": "bun --watch \"Linkedin-Style-Assistant/cli.ts\"",
+    "test": "bun test"
+  }
+}

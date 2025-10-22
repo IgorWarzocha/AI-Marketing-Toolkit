@@ -38,11 +38,10 @@ Thumbs.db
 # Output files
 *.json
 *.txt
-*.md
-!README.md
-!AGENTS.md
-!LICENSE
-!"Linkedin Style Assistant"/*.md
+
+# Exclude outputs folder contents but keep the folder structure
+Linkedin-Style-Assistant/outputs/*
+!Linkedin-Style-Assistant/outputs/.gitkeep
 
 # Personal data
 feed.md
@@ -54,3 +53,7 @@ feed.md
 
 # Logs
 *.log
+
+# Node modules
+node_modules/
+bun.lock
